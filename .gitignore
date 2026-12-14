@@ -1,0 +1,18 @@
+# Віртуальне середовище
+.venv/
+venv/
+env/
+
+# Налаштування IDE (PyCharm / VS Code)
+.idea/
+.vscode/
+
+# Кеш Python та Jupyter Notebook
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Системні файли
+.DS_Store
+Thumbs.db
